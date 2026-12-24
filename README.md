@@ -62,7 +62,7 @@ React + Supabase · 160 tests
 </td>
 <td align="center" width="50%">
 <a href="https://github.com/AvilaCarlosDev/polaris-local-ai">
-<img src="assets/projects/polaris-isla-animated.webp" alt="Animated voxel island with a golden hat, palms and sailboat: the polaris-local-ai 3D scene" width="100%"><br/>
+<img src="assets/projects/polaris-strawhat-animated.webp" alt="STRAW HAT VOYAGE: animated voxel pirate ship with a lion figurehead and a straw hat on the main sail, beside an Asian-style castle island with cherry blossom — the polaris-local-ai 3D scene" width="100%"><br/>
 <strong>🧠 polaris-local-ai</strong><br/>
 Local AI stack on an RX 580 8 GB: qwen4-35b-a3b on Strata gfx803, 96K context, SD 3.5 images<br/>
 Python + Strata gfx803 + llama.cpp/Vulkan · measured benchmarks · 41 tests
