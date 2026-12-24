@@ -33,7 +33,7 @@ const carlos = {
 };
 ```
 
-> 🛠️ **I build open-source developer tools, in Spanish, with tests and CI:** a local AI stack for an 8 GB RX 580 that runs 35B MoE models on the Strata engine with measured benchmarks (177 tok/s prefill, 39/40 agent score) and a verified catalog of 23 free APIs with five live demos. Every figure is measured in the repository, not estimated.
+> 🛠️ **I build open-source developer tools, in Spanish, with tests and CI:** a local AI stack for an 8 GB RX 580 — qwen4-35b-a3b (35B MoE, 96K, vision) on the Strata gfx803 port, plus ornith-9b, qwen3.5-4b, embeddings and SD 3.5 — with measured benchmarks (177 tok/s prefill, 12/12 graded tasks) and a verified catalog of 23 free APIs with five live demos. Every figure is measured in the repository, not estimated.
 
 > ✅ **How I work:** tests before code, real CI, bilingual documentation and data checked against the source. If a claim cannot be verified, it does not go in the README.
 
@@ -64,8 +64,8 @@ React + Supabase · 160 tests
 <a href="https://github.com/AvilaCarlosDev/polaris-local-ai">
 <img src="assets/projects/polaris-isla-animated.webp" alt="Animated voxel island with a golden hat, palms and sailboat: the polaris-local-ai 3D scene" width="100%"><br/>
 <strong>🧠 polaris-local-ai</strong><br/>
-Local AI stack on an RX 580 8 GB: 35B MoE on Strata, SD 3.5 images and measured benchmarks<br/>
-Python + Vulkan + Strata/llama.cpp · 41 tests
+Local AI stack on an RX 580 8 GB: qwen4-35b-a3b on Strata gfx803, 96K context, SD 3.5 images<br/>
+Python + Strata gfx803 + llama.cpp/Vulkan · measured benchmarks · 41 tests
 </a>
 </td>
 </tr>
